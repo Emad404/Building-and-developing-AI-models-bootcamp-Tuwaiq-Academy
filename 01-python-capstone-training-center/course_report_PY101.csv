@@ -1,0 +1,5 @@
+trainee_id,trainee_name,average_score,attendance_percentage,status,certificate_eligible
+101,Sara Ahmed,87.5,100.0,Passed,True
+102,Omar Khaled,67.5,80.0,Passed,True
+103,Layla Hassan,57.5,100.0,Failed,False
+104,Yousef Nasser,,100.0,Incomplete,False
